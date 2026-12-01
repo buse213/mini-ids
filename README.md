@@ -4,7 +4,7 @@ Python ile geliştirilen ağ trafiği analizörü ve saldırı tespit aracı. A�
 
 ## Yol Haritası
 
-- [ ] 1. Temeller – OSI/TCP-IP, IP, port, TCP, DNS, ARP, Wireshark
+- [x] 1. Temeller – OSI/TCP-IP, IP, port, TCP, DNS, ARP, Wireshark
 - [ ] 2. Paket yakalama – Scapy ile paketleri yakalama ve çözümleme
 - [ ] 3. Kural tabanlı tespit – Port taraması, ARP spoofing, SYN flood
 - [ ] 4. Test laboratuvarı – Docker ile saldırgan/kurban ağı
